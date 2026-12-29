@@ -107,7 +107,7 @@ export default function HomePage() {
               rel="noopener noreferrer"
               className="font-mono text-xs text-neutral-500 transition-colors hover:text-neutral-300"
             >
-              dawn.webintelagent.com
+              amandamaley.webintelagent.com
             </a>
           </div>
           <p className="text-xs text-neutral-500">

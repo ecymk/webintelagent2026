@@ -7,7 +7,7 @@ export async function GET() {
     {
       status: "ok",
       service: "dawn-executive-ops",
-      domain: "dawn.webintelagent.com",
+      domain: "amandamaley.webintelagent.com",
     },
     { status: 200 }
   );

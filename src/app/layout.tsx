@@ -17,20 +17,20 @@ const jetbrainsMono = JetBrains_Mono({
 });
 
 export const metadata: Metadata = {
-  metadataBase: new URL("https://dawn.webintelagent.com"),
+  metadataBase: new URL("https://amandamaley.webintelagent.com"),
   title:
     "Amanda Dawn Maley — Chief of Staff, Online Business Manager & Senior EA",
   description:
     "Executive Operations Partner, Chief of Staff, and Fractional Online Business Manager (OBM) with 10+ years across Sony Interactive Entertainment (PlayStation), Sony Pictures Entertainment, Crunchyroll, MALKA Media, and Trailer Park Group.",
   alternates: {
-    canonical: "https://dawn.webintelagent.com",
+    canonical: "https://amandamaley.webintelagent.com",
   },
   openGraph: {
     title:
       "Amanda Dawn Maley — Chief of Staff, Online Business Manager & Senior EA",
     description:
       "Protect Your Creative Vision. Reclaim Your Calendar. Fractional OBM, Chief of Staff & C-Suite Executive Operations across Entertainment, Gaming & Tech.",
-    url: "https://dawn.webintelagent.com",
+    url: "https://amandamaley.webintelagent.com",
     siteName: "Dawn Maley Executive Operations",
     locale: "en_US",
     type: "website",

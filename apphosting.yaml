@@ -1,4 +1,4 @@
-# Firebase App Hosting configuration for dawn.webintelagent.com
+# Firebase App Hosting configuration for amandamaley.webintelagent.com
 runConfig:
   minInstances: 0
   maxInstances: 10
@@ -8,7 +8,7 @@ runConfig:
 
 env:
   - variable: NEXT_PUBLIC_SITE_URL
-    value: "https://dawn.webintelagent.com"
+    value: "https://amandamaley.webintelagent.com"
     availability:
       - BUILD
       - RUNTIME

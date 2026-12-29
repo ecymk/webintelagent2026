@@ -11,7 +11,7 @@ export default function robots(): MetadataRoute.Robots {
         disallow: ["/api/"],
       },
     ],
-    sitemap: "https://dawn.webintelagent.com/sitemap.xml",
-    host: "https://dawn.webintelagent.com",
+    sitemap: "https://amandamaley.webintelagent.com/sitemap.xml",
+    host: "https://amandamaley.webintelagent.com",
   };
 }
